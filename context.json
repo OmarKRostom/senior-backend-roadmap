@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "created": "2026-04-30",
+    "last_updated": "2026-04-30",
+    "plan_start": "2026-05-01",
+    "plan_end": "2026-05-30",
+    "goal": "Intensive 30-day senior backend engineer growth plan"
+  },
+  "user": {
+    "name": "Omar Rostom",
+    "role": "Senior Backend Engineer",
+    "company": "Talabat (Delivery Hero)",
+    "languages": ["Go", ".NET", "TypeScript", "Java"],
+    "goals": [
+      "Ace staff-level system design interviews",
+      "Build deeper distributed systems knowledge",
+      "Ship better architecture decisions at work"
+    ],
+    "learning_preferences": {
+      "style": "interactive Q&A over long reading",
+      "input_format": "predefined choices over open-ended prompts",
+      "structure": "time-boxed, intense, deliverable-driven"
+    }
+  },
+  "assessment": {
+    "date": "2026-04-30",
+    "distributed_systems": {
+      "consensus_protocols": { "score": 1, "note": "Never heard of Raft/Paxos" },
+      "distributed_transactions": { "score": 1, "note": "Heard of Saga/2PC, can't explain" },
+      "consistency_models": { "score": 1, "note": "Heard of eventual consistency, can't differentiate models" },
+      "failure_modes": { "score": 1, "note": "Hasn't studied failure patterns systematically" },
+      "message_queues": { "score": 2, "note": "Basic publish/consume, doesn't understand partitioning or ordering deeply" }
+    },
+    "system_design": {
+      "end_to_end_design": { "score": 3, "note": "Decent, can dive into 1-2 areas with trade-offs" },
+      "api_design": { "score": 3, "note": "Deliberate choices based on constraints (REST vs gRPC)" },
+      "data_modeling": { "score": 2, "note": "Doesn't consider sharding/denormalization upfront" },
+      "caching_strategies": { "score": 2, "note": "Knows patterns, no at-scale invalidation experience" },
+      "event_driven_architecture": { "score": 2, "note": "Used events for async jobs, not as architectural pattern" }
+    },
+    "production_engineering": {
+      "observability": { "score": 4, "note": "Strongest area — SLOs, burn-rate alerts, leads investigations" },
+      "database_internals": { "score": 2, "note": "EXPLAIN plans only, not replication or storage engines" },
+      "resilience_patterns": { "score": 2, "note": "Basic ALB usage, no circuit breakers or rate limiting" },
+      "capacity_planning": { "score": 3, "note": "Can do napkin math for sizing" },
+      "incident_management": { "score": 3, "note": "Has led response and written post-mortems" }
+    },
+    "product_leadership": {
+      "biz_to_architecture": { "score": 3, "note": "Proactively identifies tech implications of business decisions" },
+      "rfc_writing": { "score": 3, "note": "Regular practice with alternatives and rollout plans" },
+      "mentoring": { "score": 3, "note": "Actively guides juniors on design decisions" }
+    },
+    "insights": {
+      "biggest_gap": "Distributed systems fundamentals — four scores of 1",
+      "biggest_strength": "Observability (4) — rare and valuable, use as anchor",
+      "pattern": "Strong at doing (observability, incidents, mentoring), weak at theory (consensus, consistency, DB internals)"
+    }
+  },
+  "roadmap": {
+    "week1": {
+      "dates": "2026-05-01 to 2026-05-07",
+      "theme": "Distributed Systems Deep Dive — What breaks and why",
+      "priority": "CRITICAL — filling the 1s",
+      "study": [
+        "DDIA Ch. 5-9 (Replication, Partitioning, Transactions, Consistency)",
+        "Lamport 1978 — Time, Clocks, and the Ordering of Events",
+        "Ongaro & Ousterhout — In Search of an Understandable Consensus Protocol (Raft)"
+      ],
+      "exercises": [
+        "Map dependency graph of systems at Talabat",
+        "Failure mode analysis of critical path (order placement)",
+        "Write 2-page risk analysis document",
+        "Design a distributed rate limiter (90 min timed)"
+      ],
+      "deliverable": "Top 3 Distributed Systems Risks analysis document",
+      "status": "not_started",
+      "completion": null
+    },
+    "week2": {
+      "dates": "2026-05-08 to 2026-05-14",
+      "theme": "System Design Mastery — Decisions, not diagrams",
+      "priority": "HIGH — turning 3s into 4s",
+      "study": [
+        "A Philosophy of Software Design — John Ousterhout (full book)",
+        "Building Microservices Ch. 4-6 (Integration, Splitting, Deployment)"
+      ],
+      "exercises": [
+        "Design: Notification system (45 min timed)",
+        "Design: Real-time order tracking (45 min timed)",
+        "Design: Dynamic pricing engine (45 min timed)",
+        "Design: Vendor onboarding & menu management (45 min timed)",
+        "Redo weakest design with improvements",
+        "Write RFC for a real improvement at work"
+      ],
+      "deliverable": "2 mock system design interviews with Claude",
+      "status": "not_started",
+      "completion": null
+    },
+    "week3": {
+      "dates": "2026-05-15 to 2026-05-21",
+      "theme": "Production Engineering & Resilience — Systems that survive reality",
+      "priority": "HIGH — filling the 2s",
+      "study": [
+        "SRE Book Ch. 1-4, 10-12, 17-18",
+        "Release It! — stability patterns chapters",
+        "The Tail at Scale — Dean & Barroso (Google)"
+      ],
+      "exercises": [
+        "Observability audit of a service you own",
+        "Design a chaos engineering experiment",
+        "Write a capacity planning document",
+        "Create incident response playbook",
+        "Design multi-region failover strategy"
+      ],
+      "deliverable": "Production readiness review document",
+      "status": "not_started",
+      "completion": null
+    },
+    "week4": {
+      "dates": "2026-05-22 to 2026-05-28",
+      "theme": "Product-Minded Architecture & Synthesis — Right system, right problem",
+      "priority": "MEDIUM — synthesis and capstone",
+      "study": [
+        "Team Topologies — Skelton & Pais",
+        "Accelerate — Forsgren, Humble, Kim",
+        "Choose Boring Technology — Dan McKinley",
+        "Write code easy to delete — tef"
+      ],
+      "exercises": [
+        "Write two competing architecture proposals for a real feature",
+        "Architectural retrospective on a past decision",
+        "Teaching document for a junior engineer",
+        "Capstone: full food delivery platform design (2 hours)",
+        "Month retrospective and 90-day continuation plan"
+      ],
+      "deliverable": "Capstone system design + 60-min design review with Claude",
+      "status": "not_started",
+      "completion": null
+    },
+    "final_days": {
+      "dates": "2026-05-29 to 2026-05-30",
+      "theme": "Synthesis & Forward Planning",
+      "tasks": [
+        "Compile all deliverables into portfolio",
+        "Write lessons learned document",
+        "Build 3-month continuation plan",
+        "Final comprehensive review with Claude"
+      ],
+      "status": "not_started"
+    }
+  },
+  "reading_list": {
+    "must_read_this_month": [
+      { "title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "status": "not_started" },
+      { "title": "A Philosophy of Software Design", "author": "John Ousterhout", "status": "not_started" },
+      { "title": "Release It!", "author": "Michael Nygard", "status": "not_started" }
+    ],
+    "papers": [
+      { "title": "Time, Clocks, and the Ordering of Events", "author": "Lamport 1978", "week": 1, "status": "not_started" },
+      { "title": "In Search of an Understandable Consensus Protocol (Raft)", "author": "Ongaro & Ousterhout", "week": 1, "status": "not_started" },
+      { "title": "The Tail at Scale", "author": "Dean & Barroso", "week": 3, "status": "not_started" },
+      { "title": "Dynamo: Amazon's Highly Available Key-Value Store", "author": "DeCandia et al.", "week": null, "status": "not_started" }
+    ]
+  },
+  "interaction_log": [
+    {
+      "date": "2026-04-30",
+      "type": "assessment",
+      "summary": "Completed full self-assessment across 18 dimensions. Identified distributed systems fundamentals as critical gap. Observability as strongest area. Plan calibrated accordingly."
+    }
+  ],
+  "claude_capabilities_used": {
+    "available": [
+      "Quiz me on [topic] — adaptive difficulty",
+      "Mock interview: [problem] — system design simulation",
+      "Review my design: [paste] — architectural critique",
+      "Teach me [concept] — practical deep dive",
+      "Challenge my RFC — adversarial review",
+      "What would break if... — failure mode analysis"
+    ],
+    "used_so_far": ["self-assessment"]
+  }
+}
